@@ -1,1 +1,0 @@
-Pricing : ajoute le modèle de Garman-Kohlhagen (options de change)
