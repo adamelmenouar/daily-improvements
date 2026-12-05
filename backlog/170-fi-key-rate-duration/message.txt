@@ -1,1 +1,0 @@
-Obligations : ajoute les durations par point de courbe (key rate durations)
