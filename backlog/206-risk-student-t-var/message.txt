@@ -1,1 +1,0 @@
-Risque : ajoute la VaR à loi de Student
