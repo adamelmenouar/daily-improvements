@@ -1,1 +1,0 @@
-Statistiques : ajoute le test t sur la moyenne des rendements
